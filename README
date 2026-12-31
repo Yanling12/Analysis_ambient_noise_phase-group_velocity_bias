@@ -2,10 +2,10 @@ Analysis of ambient noise phase/group velocity bias
 
 Ambient noise phase and group velocity correction applied in Liang et al.(2026) https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2026JB034275, here are codes how to measure them.
 
-1_plot_alldispersion_curves_showbias.ipynb and 2_plot_single_dispersion_curves_samesta_AN_earthq.ipynb show velocity bias between ambient noise and event dispersion curves
+1_plot_alldispersion_curves_showbias.ipynb (figure.Disp_total_averageVel.png) and 2_plot_single_dispersion_curves_samesta_AN_earthq.ipynb show velocity bias between ambient noise and event dispersion curves (example:figure.-6C.GF07-GF08.sac.Gro.interp_20200416T114523.960000Z_6C.GF08..HHZ.sac.Gro.interp.png)
 
-3_analysis_azimuth_distance_bias_28s.ipynb to analyze velocity bias at azimuth distribution and distance
+3_analysis_azimuth_distance_bias_28s.ipynb to analyze velocity bias at azimuth distribution and distance (figures.similarpath_bias_azimuth_28s_mean_bin.png and similarpath_bias_distance_28s_mean_bin.png)
 
-4_select_overlapping_curves_calculate_bias_correct.ipynb to select overlapping curves documents, and calculated bias on the selected curves, corrected ambient noise velocity with the bias
+4_select_overlapping_curves_calculate_bias_correct.ipynb (figure.event_noise.png) to select overlapping curves documents, and calculated bias on the selected curves, corrected ambient noise velocity with the bias (figures.mean_stdbar_fitting-bias.png and similarpath_fitting_bias.png)
 
 
